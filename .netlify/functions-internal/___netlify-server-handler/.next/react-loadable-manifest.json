@@ -1,0 +1,24 @@
+{
+  "app/page.tsx -> @/components/HeroScene": {
+    "id": 645,
+    "files": [
+      "static/chunks/b536a0f1.7db914a4e804cfbc.js",
+      "static/chunks/51749ec1.80fd3a292be69f28.js",
+      "static/chunks/95.fbb06aaeb743e1a6.js"
+    ]
+  },
+  "components/ClientLayout.tsx -> @/components/AIChatWidget": {
+    "id": 590,
+    "files": [
+      "static/chunks/590.37f549640548ed7b.js"
+    ]
+  },
+  "node_modules/@react-three/drei/core/VideoTexture.js -> hls.js": {
+    "id": null,
+    "files": []
+  },
+  "node_modules/@react-three/drei/web/FaceLandmarker.js -> @mediapipe/tasks-vision": {
+    "id": null,
+    "files": []
+  }
+}
